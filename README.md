@@ -301,7 +301,9 @@ void assert_failed(uint8_t *file, uint32_t line)
 
  
 ## layout of the circuit 
- 
+
+ <img width="1701" height="775" alt="Screenshot 2026-11-26 083022" src="https://github.com/user-attachments/assets/d534cf93-cb4d-4904-ad67-99fe98cdf643" />
+
  
 ## Result :
 Interfacing a digital Input (Pushbutton ) with ARM microcontroller based IOT development is executed and the results are verified.
